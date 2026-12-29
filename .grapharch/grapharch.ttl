@@ -2,6 +2,7 @@
 @prefix ga: <https://ekgf.org/ontology/grapharch#> .
 @prefix ekgf: <https://ekgf.org/ontology/grapharch/theme/ekgf#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix artgov: <https://ekgf.org/ontology/artifact-governance#> .
 
 [] a ga:Project ;
     dct:title "Languages, Countries and Codes (LCC)" ;
@@ -258,3 +259,7 @@
 <https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-ZA/> dct:source <https://www.omg.org/spec/LCC/20211101/Countries/Regions/ISO3166-2-SubdivisionCodes-ZA.rdf> .
 <https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-ZM/> dct:source <https://www.omg.org/spec/LCC/20211101/Countries/Regions/ISO3166-2-SubdivisionCodes-ZM.rdf> .
 <https://www.omg.org/spec/LCC/Countries/Regions/ISO3166-2-SubdivisionCodes-ZW/> dct:source <https://www.omg.org/spec/LCC/20211101/Countries/Regions/ISO3166-2-SubdivisionCodes-ZW.rdf> .
+
+# Family "Languages, Countries and Codes (LCC)", described in https://github.com/EKGF/.github/blob/main/.grapharch/families.ttl
+<https://github.com/EKGF/omg-lcc> a artgov:Repository ;
+    artgov:inFamily <urn:uuid:504aa2b6-141f-43d7-8c37-21c7279f58fd> .
